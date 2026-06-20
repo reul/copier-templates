@@ -1,0 +1,14 @@
+package {{ package_name }}.lwjgl3
+
+import com.badlogic.gdx.backends.lwjgl3.Lwjgl3Application
+import com.badlogic.gdx.backends.lwjgl3.Lwjgl3ApplicationConfiguration
+import {{ package_name }}.{{ main_class_name }}
+
+fun main() {
+    Lwjgl3Application({{ main_class_name }}(), Lwjgl3ApplicationConfiguration().apply {
+        setTitle("{{ game_name }}")
+        setWindowedMode(960, 540)
+        useVsync(true)
+        setForegroundFPS(60)
+    })
+}

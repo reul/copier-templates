@@ -1,0 +1,13 @@
+[versions]
+gdx = "1.14.2"
+kotlin = "2.3.20"
+fleks = "2.14"
+
+[libraries]
+gdx-core = { module = "com.badlogicgames.gdx:gdx", version.ref = "gdx" }
+gdx-backend-lwjgl3 = { module = "com.badlogicgames.gdx:gdx-backend-lwjgl3", version.ref = "gdx" }
+gdx-platform = { module = "com.badlogicgames.gdx:gdx-platform", version.ref = "gdx" }
+fleks = { module = "io.github.quillraven.fleks:Fleks", version.ref = "fleks" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
