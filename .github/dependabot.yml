@@ -1,0 +1,6 @@
+version: 2
+updates:
+  - package-ecosystem: "gradle"
+    directory: "/libgdx-kotlin/template"
+    schedule:
+      interval: "weekly"
